@@ -27,3 +27,9 @@ This tool performs recursive DNS lookups, not zone transfers or subdomain enumer
 ## Skills demonstrated
 
 DNS record types, recursive resolution, Python CLI development, exception handling and JSON serialization.
+
+## Example Output
+
+Successful DNS record scan of google.com.
+
+![DNS Scanner Demo](dns-scanner-demo.png)
