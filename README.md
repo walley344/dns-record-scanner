@@ -32,4 +32,4 @@ DNS record types, recursive resolution, Python CLI development, exception handli
 
 Successful DNS record scan of google.com.
 
-![DNS Scanner Demo](./dns-scanner-demo.png)
+![DNS Scanner Demo](./dns-scanner-demo.png.png)
